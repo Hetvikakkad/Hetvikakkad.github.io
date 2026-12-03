@@ -24,9 +24,22 @@ section{padding:82px 0}.sectionhead{margin-bottom:32px}.sectionhead .eyebrow{mar
 @media(max-width:800px){.hero{grid-template-columns:1fr;gap:30px;padding:55px 0}.hero-card{max-width:460px;margin:auto}.navlinks{gap:12px;font-size:.8rem}.navlinks a:nth-child(2),.navlinks a:nth-child(4){display:none}.grid2{grid-template-columns:1fr}.hero h1{font-size:clamp(2.7rem,12vw,4rem)}}
 @media(max-width:480px){.wrap{width:min(var(--max),calc(100% - 28px))}.navinner{height:64px}.navlinks{gap:10px}.navlinks a:nth-child(3){display:none}.navinner>.btn{padding:9px 11px;font-size:.8rem}.hero{min-height:auto}.actions .btn{width:100%}section{padding:60px 0}.card{padding:19px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Extra polished motion */
+#scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--cyan),var(--violet));z-index:100;box-shadow:0 0 12px #67e8f980}
+.card{transform-style:preserve-3d}
+.hero .eyebrow{animation:fadeSlide .8s both}
+.hero h1{animation:fadeSlide .9s .08s both}
+.hero p{animation:fadeSlide .9s .16s both}
+.hero .actions{animation:fadeSlide .9s .24s both}
+@keyframes fadeSlide{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.chip{transition:transform .2s,background .2s,border-color .2s}
+.chip:hover{transform:translateY(-3px);background:#67e8f918;border-color:#67e8f96b}
+
 </style>
 </head>
 <body>
+<div id="scroll-progress"></div>
 <nav><div class="wrap navinner"><a class="brand" href="#home">HETVI<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a></div><a class="btn" href="#contact">Let's connect ↗</a></div></nav>
 <main>
 <div class="wrap hero" id="home">
@@ -58,6 +71,27 @@ section{padding:82px 0}.sectionhead{margin-bottom:32px}.sectionhead .eyebrow{mar
 const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}}),{threshold:.12});
 document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 document.getElementById("year").textContent=new Date().getFullYear();
+
+// Smooth section navigation while keeping the browser URL clean (no #section fragment).
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', function(event) {
+    const targetId = this.getAttribute('href').slice(1);
+    const target = document.getElementById(targetId);
+    if (target) {
+      event.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+
+const progressBar=document.getElementById("scroll-progress");
+window.addEventListener("scroll",()=>{
+  const scrollable=document.documentElement.scrollHeight-window.innerHeight;
+  const progress=scrollable>0?(window.scrollY/scrollable)*100:0;
+  progressBar.style.width=progress+"%";
+},{passive:true});
+
 </script>
 </body>
 </html>
