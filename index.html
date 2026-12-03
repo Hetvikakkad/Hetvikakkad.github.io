@@ -36,6 +36,274 @@ section{padding:82px 0}.sectionhead{margin-bottom:32px}.sectionhead .eyebrow{mar
 .chip{transition:transform .2s,background .2s,border-color .2s}
 .chip:hover{transform:translateY(-3px);background:#67e8f918;border-color:#67e8f96b}
 
+
+/* Portfolio refresh: responsive navigation, vivid accents, polished motion */
+:root{--bg:#070914;--panel:#121629;--panel2:#0d1122;--text:#f5f6ff;--muted:#a5abc5;--line:rgba(167,139,250,.19);--cyan:#8b5cf6;--violet:#fb7185}
+body:before{background:radial-gradient(circle at 12% 16%,rgba(139,92,246,.17),transparent 32%),radial-gradient(circle at 88% 28%,rgba(251,113,133,.13),transparent 30%),radial-gradient(circle at 48% 85%,rgba(56,189,248,.09),transparent 28%);animation:ambient 18s ease-in-out infinite alternate}
+.brand span,.eyebrow,.meta,.projecttop .tag{color:#c4b5fd}
+.btn{border-color:rgba(196,181,253,.35);background:linear-gradient(120deg,rgba(139,92,246,.18),rgba(251,113,133,.12))}
+.btn.primary{background:linear-gradient(110deg,#a78bfa,#fb7185);color:#100c1c}
+.card{background:linear-gradient(145deg,rgba(19,23,43,.95),rgba(12,16,31,.88));border-color:rgba(167,139,250,.18);box-shadow:0 10px 35px rgba(0,0,0,.12)}
+.card:hover{border-color:#c4b5fd75;box-shadow:0 18px 48px rgba(139,92,246,.13)}
+.chip{background:#a78bfa10;border-color:#a78bfa35;color:#e3dcff}
+#scroll-progress{background:linear-gradient(90deg,#8b5cf6,#fb7185,#38bdf8)}
+.navinner{gap:14px}.navlinks{gap:clamp(9px,2vw,22px)}
+.freelance-grid{margin-bottom:34px}
+.freelance-card{display:flex;flex-direction:column;gap:14px}
+.freelance-card p{flex:1}
+.project-link{align-self:flex-start;margin-top:5px}
+.web-preview{min-height:190px;border-radius:15px;position:relative;overflow:hidden;padding:18px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:1px solid #ffffff1a;isolation:isolate}
+.web-preview:before{content:"";position:absolute;inset:-40%;z-index:-1;animation:previewGlow 8s ease-in-out infinite alternate}
+.jackpot-preview{background:linear-gradient(135deg,#1b1420,#33202a 55%,#151827)}
+.jackpot-preview:before{background:radial-gradient(circle at 30% 40%,#f59e0b40,transparent 34%),radial-gradient(circle at 75% 70%,#fb718540,transparent 30%)}
+.jalaram-preview{background:linear-gradient(135deg,#101e28,#142c32 55%,#151827)}
+.jalaram-preview:before{background:radial-gradient(circle at 25% 45%,#38bdf840,transparent 34%),radial-gradient(circle at 75% 65%,#34d39930,transparent 30%)}
+.preview-pill{font-size:.62rem;letter-spacing:.17em;border:1px solid #ffffff35;border-radius:99px;padding:5px 9px;color:#e8eaff;margin-bottom:13px}
+.preview-brand{font:700 clamp(1.4rem,4vw,2.2rem)/.95 "Space Grotesk";letter-spacing:.06em;color:#fff;text-shadow:0 5px 22px #0006}
+.preview-brand span{font-size:.72em;letter-spacing:.24em}
+.preview-line{height:2px;width:64px;margin:13px auto;background:linear-gradient(90deg,#a78bfa,#fb7185)}
+.preview-sub{font-size:.72rem;color:#d7dbea;letter-spacing:.04em}
+@keyframes previewGlow{to{transform:translate(9%,7%) scale(1.12)}}
+@media(max-width:800px){
+ .wrap{width:min(var(--max),calc(100% - 32px))}
+ .navinner{height:auto;min-height:66px;flex-wrap:wrap;padding:12px 0}
+ .navlinks{order:3;width:100%;overflow-x:auto;white-space:nowrap;padding:4px 0 7px;justify-content:flex-start;scrollbar-width:none}
+ .navlinks::-webkit-scrollbar{display:none}
+ .navlinks a:nth-child(n){display:inline-block}
+ .navinner>.btn{margin-left:auto}
+ .hero{grid-template-columns:1fr;gap:26px;padding:46px 0 55px;min-height:auto}
+ .hero>div:first-child{text-align:left}
+ .hero h1{font-size:clamp(2.55rem,11vw,4.2rem);overflow-wrap:anywhere}
+ .hero p{font-size:1rem}
+ .hero-card{width:100%;max-width:100%;padding:22px}
+ .monogram{height:105px;width:105px;border-radius:26px;font-size:2.8rem}
+ section{padding:58px 0}
+ .sectionhead h2{line-height:1.12}
+ .grid2{grid-template-columns:minmax(0,1fr);gap:14px}
+ .card{min-width:0;padding:20px}
+ .projecttop{flex-wrap:wrap}
+ .projecttop h3{overflow-wrap:anywhere}
+ .web-preview{min-height:170px}
+ .contact .card{min-width:0;flex-basis:100%}
+ .actions .btn{width:100%}
+}
+@media(max-width:420px){
+ .wrap{width:calc(100% - 24px)}
+ .navlinks{gap:15px;font-size:.82rem}
+ .navinner>.btn{font-size:.76rem;padding:8px 10px}
+ .hero h1{font-size:2.55rem}
+ .statgrid{gap:8px}
+ .stat{padding:11px 8px}
+ .stat strong{font-size:1.1rem}
+ .stat small{font-size:.72rem}
+ .chips{gap:7px}
+ .chip{font-size:.75rem;padding:6px 9px}
+ .card{padding:17px}
+ .web-preview{min-height:150px}
+}
+@media(prefers-reduced-motion:reduce){.web-preview:before{animation:none}}
+
+
+/* Professional portfolio theme: midnight navy, teal, and restrained champagne */
+:root{
+ --bg:#071321;--panel:#0e2032;--panel2:#0a1928;--text:#f2f7fb;--muted:#a8bacb;
+ --line:rgba(148,190,210,.18);--cyan:#5eead4;--violet:#d6b878;--max:1120px
+}
+body{background:var(--bg);color:var(--text)}
+body:before{
+ background:radial-gradient(circle at 12% 12%,rgba(45,212,191,.13),transparent 32%),
+ radial-gradient(circle at 88% 24%,rgba(214,184,120,.10),transparent 30%),
+ radial-gradient(circle at 50% 92%,rgba(56,189,248,.07),transparent 34%);
+ animation:ambient 22s ease-in-out infinite alternate
+}
+nav{background:rgba(7,19,33,.88);border-bottom-color:rgba(148,190,210,.16)}
+.brand span,.eyebrow,.meta,.projecttop .tag{color:#5eead4}
+.hero h1 .gradient{background:linear-gradient(100deg,#5eead4 5%,#9ad7e6 52%,#d6b878 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{border:1px solid rgba(94,234,212,.28);background:linear-gradient(120deg,rgba(45,212,191,.10),rgba(214,184,120,.07));color:#e9f5f7}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(45,212,191,.12);border-color:rgba(94,234,212,.58)}
+.btn.primary{background:linear-gradient(110deg,#5eead4,#a7d9df);color:#071321;border:0}
+.hero-card{background:linear-gradient(145deg,rgba(14,32,50,.96),rgba(8,24,39,.86));border-color:rgba(94,234,212,.20);box-shadow:0 25px 90px #0005}
+.hero-card:before{background:#5eead41a}
+.monogram{background:linear-gradient(135deg,#5eead4,#b5dce2 65%,#d6b878);color:#071321;box-shadow:0 0 45px #5eead41f}
+.stat strong{color:#5eead4}
+.card{background:linear-gradient(145deg,rgba(14,32,50,.96),rgba(9,24,39,.90));border-color:rgba(148,190,210,.16);box-shadow:0 10px 30px rgba(0,0,0,.10)}
+.card:hover{transform:translateY(-6px);border-color:rgba(94,234,212,.42);box-shadow:0 20px 48px rgba(45,212,191,.08)}
+.chip{background:rgba(94,234,212,.055);border-color:rgba(94,234,212,.20);color:#d2f5ef}
+.chip:hover{background:rgba(94,234,212,.12);border-color:rgba(94,234,212,.48)}
+.timeline{border-left-color:rgba(94,234,212,.32)}
+.timeline .card:before{background:#5eead4;box-shadow:0 0 0 5px rgba(94,234,212,.12)}
+#scroll-progress{background:linear-gradient(90deg,#5eead4,#9ad7e6,#d6b878);box-shadow:0 0 12px #5eead440}
+.contact a{color:#5eead4}
+.projecttop .tag{border-color:rgba(94,234,212,.28)}
+.jackpot-preview{background:linear-gradient(135deg,#172536,#263342 55%,#121e2c)}
+.jackpot-preview:before{background:radial-gradient(circle at 30% 40%,#d6b87830,transparent 34%),radial-gradient(circle at 75% 70%,#5eead425,transparent 30%)}
+.jalaram-preview{background:linear-gradient(135deg,#102a32,#15353a 55%,#12232d)}
+.jalaram-preview:before{background:radial-gradient(circle at 25% 45%,#5eead430,transparent 34%),radial-gradient(circle at 75% 65%,#d6b87820,transparent 30%)}
+.preview-line{background:linear-gradient(90deg,#5eead4,#d6b878)}
+.web-preview{border-color:rgba(148,190,210,.18)}
+.preview-pill{border-color:rgba(226,240,245,.28);color:#e2edf2}
+.preview-sub{color:#c5d6e2}
+footer{border-top-color:rgba(148,190,210,.16)}
+/* refined reveal animation with soft stagger */
+.reveal{opacity:0;transform:translateY(22px) scale(.99);transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0) scale(1)}
+.card{transition:transform .32s cubic-bezier(.2,.7,.2,1),border-color .32s,box-shadow .32s}
+.hero-card{animation:floatCard 7s ease-in-out infinite}
+@keyframes floatCard{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes ambient{0%{transform:translate3d(-1%,0,0) scale(1)}100%{transform:translate3d(2%,-1%,0) scale(1.05)}}
+@media(prefers-reduced-motion:reduce){.hero-card{animation:none}.reveal{opacity:1;transform:none;transition:none}.card,.chip,.btn{transition:none}}
+
+
+/* Contact section layout polish */
+.contact{
+ display:grid;
+ grid-template-columns:repeat(4,minmax(0,1fr));
+ gap:16px;
+ align-items:stretch;
+}
+.contact .card{
+ min-width:0;
+ width:100%;
+ flex:none;
+ padding:25px 24px;
+ display:flex;
+ flex-direction:column;
+ justify-content:flex-start;
+ gap:10px;
+ border-radius:22px;
+ min-height:150px;
+ background:linear-gradient(145deg,rgba(14,32,50,.98),rgba(8,24,39,.94));
+}
+.contact .card h3{
+ margin:0;
+ font-size:1.12rem;
+ line-height:1.3;
+ color:var(--text);
+}
+.contact .card a{
+ display:inline-flex;
+ align-items:center;
+ gap:7px;
+ width:fit-content;
+ max-width:100%;
+ color:var(--cyan);
+ font-size:.98rem;
+ line-height:1.55;
+ text-decoration:none;
+ overflow-wrap:anywhere;
+ word-break:normal;
+ transition:color .2s ease,transform .2s ease;
+}
+.contact .card a:hover{color:#d6b878;transform:translateX(3px)}
+.contact .card:after{
+ content:"";
+ display:block;
+ width:32px;
+ height:2px;
+ margin-top:auto;
+ border-radius:3px;
+ background:linear-gradient(90deg,var(--cyan),var(--violet));
+ opacity:.75;
+}
+#contact .sectionhead{max-width:850px;margin-bottom:34px}
+#contact .sectionhead h2{max-width:100%;line-height:1.08;letter-spacing:-.04em}
+#contact .sectionhead p{max-width:720px;line-height:1.8}
+#contact .actions{margin-top:26px}
+@media(max-width:1050px){
+ .contact{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ #contact .sectionhead h2{font-size:clamp(2rem,9vw,2.8rem)}
+ #contact .sectionhead p{font-size:.96rem}
+ .contact{grid-template-columns:minmax(0,1fr);gap:12px}
+ .contact .card{min-height:unset;padding:20px 21px;border-radius:17px}
+ .contact .card a{font-size:.94rem}
+}
+@media(prefers-reduced-motion:reduce){.contact .card a{transition:none}}
+
+
+/* Final contact polish + mobile-first responsive refinements */
+#contact .sectionhead{max-width:900px;margin-bottom:30px}
+#contact .sectionhead .eyebrow{letter-spacing:.18em;font-weight:750}
+#contact .sectionhead h2{font-size:clamp(2.35rem,5.3vw,4.15rem);max-width:780px}
+#contact .sectionhead p{font-size:clamp(.98rem,1.4vw,1.12rem);max-width:680px}
+.contact{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.contact .card{
+ position:relative;overflow:hidden;min-height:136px;padding:23px 24px 20px 82px;
+ border-radius:20px;display:flex;flex-direction:column;justify-content:center;gap:8px;
+ background:linear-gradient(135deg,rgba(14,32,50,.98),rgba(8,24,39,.95));
+ border:1px solid rgba(148,190,210,.19);
+ transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .3s;
+}
+.contact .card:before{
+ position:absolute;left:23px;top:50%;transform:translateY(-50%);
+ width:42px;height:42px;display:grid;place-items:center;border-radius:13px;
+ background:linear-gradient(135deg,rgba(94,234,212,.13),rgba(214,184,120,.10));
+ border:1px solid rgba(94,234,212,.22);color:var(--cyan);
+ font-size:19px;font-weight:700;
+}
+.contact .card:nth-child(1):before{content:"✉"}
+.contact .card:nth-child(2):before{content:"☎"}
+.contact .card:nth-child(3):before{content:"in";font-family:Arial,sans-serif;font-size:17px}
+.contact .card:nth-child(4):before{content:"⌘";font-size:23px}
+.contact .card:after{position:absolute;right:20px;bottom:18px;margin:0;width:24px;opacity:.55}
+.contact .card:hover{transform:translateY(-5px);border-color:rgba(94,234,212,.4);box-shadow:0 16px 35px rgba(0,0,0,.18),0 0 25px rgba(45,212,191,.055)}
+.contact .card h3{font-size:1.08rem;letter-spacing:-.02em}
+.contact .card a{width:100%;font-size:clamp(.88rem,1.2vw,.98rem);line-height:1.55;overflow-wrap:anywhere;word-break:break-word}
+.contact .card a:hover{transform:none}
+#contact .actions .btn{padding:13px 20px;border-radius:13px}
+@media(max-width:900px){
+ .contact{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+ .contact .card{padding:20px 19px 20px 72px;min-height:120px}
+ .contact .card:before{left:17px;width:40px;height:40px}
+}
+@media(max-width:600px){
+ #contact{padding:52px 0}
+ #contact .sectionhead{margin-bottom:23px}
+ #contact .sectionhead h2{font-size:clamp(2rem,9vw,2.7rem);line-height:1.08;letter-spacing:-.045em}
+ #contact .sectionhead p{font-size:.94rem;line-height:1.7}
+ .contact{grid-template-columns:minmax(0,1fr);gap:11px}
+ .contact .card{min-height:92px;padding:17px 42px 17px 70px;border-radius:16px;gap:5px}
+ .contact .card:before{left:16px;width:39px;height:39px;border-radius:12px;font-size:17px}
+ .contact .card:after{right:14px;bottom:14px;width:17px}
+ .contact .card h3{font-size:1rem}
+ .contact .card a{font-size:.88rem;line-height:1.45}
+ #contact .actions{margin-top:20px}
+ #contact .actions .btn{width:100%;justify-content:center}
+}
+@media(max-width:380px){
+ .contact .card{padding-left:63px;padding-right:30px}
+ .contact .card:before{left:12px;width:36px;height:36px}
+ .contact .card a{font-size:.82rem}
+}
+/* Mobile layout fixes across the whole portfolio */
+@media(max-width:600px){
+ .wrap{width:calc(100% - 28px)}
+ section{padding:50px 0}
+ .hero{padding:42px 0 48px;min-height:auto;grid-template-columns:minmax(0,1fr);gap:24px}
+ .hero h1{font-size:clamp(2.45rem,11.5vw,3.55rem);line-height:1.02;letter-spacing:-.055em}
+ .hero p{font-size:.98rem;line-height:1.7}
+ .hero-card{width:100%;max-width:none;padding:20px;border-radius:20px}
+ .hero-card .statgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sectionhead h2{font-size:clamp(1.9rem,9vw,2.55rem);line-height:1.1}
+ .grid2{grid-template-columns:minmax(0,1fr);gap:13px}
+ .card{min-width:0;padding:18px;border-radius:17px}
+ .projecttop{gap:9px;align-items:flex-start}
+ .projecttop h3{font-size:1.05rem;line-height:1.3}
+ .chips{flex-wrap:wrap}
+ .actions{gap:10px}
+ .actions .btn{width:100%;justify-content:center}
+ .navinner{padding:10px 0;min-height:unset;gap:10px}
+ .navlinks{width:100%;order:3;display:flex;overflow-x:auto;white-space:nowrap;gap:17px;padding:7px 0 8px;scrollbar-width:none}
+ .navlinks::-webkit-scrollbar{display:none}
+ .navinner>.btn{margin-left:auto;padding:8px 11px;font-size:.78rem}
+ footer .wrap{font-size:.78rem;line-height:1.7}
+}
+@media(prefers-reduced-motion:reduce){
+ .contact .card,.contact .card:before{transition:none}
+ .contact .card:hover{transform:none}
+}
+
 </style>
 </head>
 <body>
@@ -53,8 +321,15 @@ section{padding:82px 0}.sectionhead{margin-bottom:32px}.sectionhead .eyebrow{mar
 <div class="card"><div class="meta">January 2023 – May 2023 · Ahmedabad</div><h3>iOS Developer Intern — IConflux Technologies Pvt. Ltd.</h3><p>Gained hands-on experience in iOS application development using Swift, contributing to mobile feature development and UI implementation.</p></div>
 <div class="card"><div class="meta">Ahmedabad</div><h3>Python Django Developer Intern — BrainyBeam Technologies</h3><p>Engineered backend web features using Python and Django; worked on database models, views, and REST endpoints.</p></div>
 </div></div></section>
-<section id="projects"><div class="wrap reveal"><div class="sectionhead"><div class="eyebrow">Selected work</div><h2>Projects I've contributed to</h2><p>A selection of mobile applications and solutions from my resume.</p></div><div class="grid2">
-<div class="card"><div class="projecttop"><h3>Saathi4U — Matrimony App</h3><span class="tag">Freelance</span></div><p>Partner discovery app with smart matching, real-time one-on-one Socket.IO chat, connection requests, likes, and profile filters for age, location, religion, and preferences. Active user base of 500+.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">Socket.IO</span><span class="chip">GraphQL</span></div></div>
+<section id="projects"><div class="wrap reveal"><div class="sectionhead"><div class="eyebrow">Portfolio</div><h2>Projects &amp; work</h2><p>Explore freelance projects and professional applications across web and mobile.</p></div>
+<div class="sectionhead" style="margin-top:28px;margin-bottom:18px"><div class="eyebrow">Freelance projects</div><h2 style="font-size:clamp(1.45rem,3vw,2rem)">Websites &amp; mobile app</h2><p>Freelance work including two business websites and the Saathi4U matrimony mobile application.</p></div>
+<div class="grid2 freelance-grid">
+<div class="card freelance-card"><div class="web-preview jackpot-preview"><span class="preview-pill">FREELANCE WEBSITE</span><div class="preview-brand">JACKPOT<br><span>GARMENTS</span></div><div class="preview-line"></div><div class="preview-sub">Men’s & Women’s Readymade Garments</div></div><div class="projecttop"><h3>Jackpot Garments</h3><span class="tag">Website</span></div><p>Readymade garments website showcasing men’s and women’s collections, including kurta sets, western, casual, formal, and nightwear styles.</p><div class="chips"><span class="chip">Static Website</span><span class="chip">Responsive UI</span></div><a class="btn project-link" href="https://jackpotgarments.in/" target="_blank" rel="noopener">Visit website ↗</a></div>
+<div class="card freelance-card"><div class="web-preview jalaram-preview"><span class="preview-pill">FREELANCE WEBSITE</span><div class="preview-brand">JALARAM<br><span>GROUP</span></div><div class="preview-line"></div><div class="preview-sub">Insurance Consultancy · Logistics</div></div><div class="projecttop"><h3>Jalaram Group</h3><span class="tag">Website</span></div><p>Group website presenting Jalaram Consultancy’s insurance services and Jalaram Logistics’ goods transportation solutions using 20FT and 40FT trucks and trailers.</p><div class="chips"><span class="chip">Static Website</span><span class="chip">Responsive UI</span></div><a class="btn project-link" href="https://jalaramgrp.in/" target="_blank" rel="noopener">Visit website ↗</a></div>
+<div class="card freelance-card"><div class="projecttop"><h3>Saathi4U — Matrimony App</h3><span class="tag">Freelance App</span></div><p>Matrimony app for partner discovery with smart matching, real-time one-to-one chat, connection requests, likes, and profile filters for age, location, religion, and preferences. Active user base of 500+.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">Socket.IO</span><span class="chip">GraphQL</span></div></div></div>
+<div class="sectionhead" style="margin-top:36px;margin-bottom:18px"><div class="eyebrow">Company projects</div><h2 style="font-size:clamp(1.45rem,3vw,2rem)">Professional applications</h2><p>Mobile solutions delivered as part of my professional experience.</p></div>
+<div class="grid2">
+
 <div class="card"><div class="projecttop"><h3>MIT — Steel Industry Suite</h3><span class="tag">ERP</span></div><p>ERP solution with Grade, Ingot, Work House, and Sales modules. Centralized operations and reduced manual data entry through real-time data management.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">ERP</span></div></div>
 <div class="card"><div class="projecttop"><h3>Mount CRM — Real Estate</h3><span class="tag">CRM</span></div><p>Property inquiry management, agent transfer workflows, follow-up logging, and real-time push notifications.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">Push Notifications</span></div></div>
 <div class="card"><div class="projecttop"><h3>Fingers — E-commerce</h3><span class="tag">E-commerce</span></div><p>Digital accessories shopping app with workforce tools including Punch In/Out attendance and Daily Sales Report generation for 30+ field staff.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">E-commerce</span></div></div>
@@ -64,7 +339,7 @@ section{padding:82px 0}.sectionhead{margin-bottom:32px}.sectionhead .eyebrow{mar
 <div class="card"><div class="projecttop"><h3>Fashion Revolution — Website</h3><span class="tag">Academic</span></div><p>Online clothing store built as BCA final-year project, including backend logic, database schema, and frontend templates using Django.</p><div class="chips"><span class="chip">Python</span><span class="chip">Django</span></div></div>
 </div></div></section>
 <section id="education"><div class="wrap reveal"><div class="sectionhead"><div class="eyebrow">Academic background</div><h2>Education & languages</h2></div><div class="grid2"><div class="card"><div class="meta">2021 – 2023</div><h3>Master of Computer Application (MCA)</h3><p>GLS University · Ahmedabad</p></div><div class="card"><div class="meta">2018 – 2021</div><h3>Bachelor of Computer Application (BCA)</h3><p>Shri Umiya BCA College · Gujarat University · Ahmedabad</p></div><div class="card"><h3>Languages</h3><div class="chips"><span class="chip">English</span><span class="chip">Hindi</span><span class="chip">Gujarati</span></div></div><div class="card"><h3>Domains</h3><div class="chips"><span class="chip">CRM</span><span class="chip">E-commerce</span><span class="chip">ERP</span><span class="chip">Insurance</span><span class="chip">Real Estate</span><span class="chip">Steel Industry</span></div></div></div></div></section>
-<section id="contact"><div class="wrap reveal"><div class="sectionhead"><div class="eyebrow">Get in touch</div><h2>Let's build something great.</h2><p>Reach out for professional opportunities, collaborations, or a conversation about mobile development.</p></div><div class="contact"><div class="card"><h3>Email</h3><a href="mailto:hetvikakkad11@gmail.com">hetvikakkad11@gmail.com</a></div><div class="card"><h3>Phone</h3><a href="tel:+919913917000">+91 9913917000</a></div><div class="card"><h3>LinkedIn</h3><a href="https://linkedin.com/in/hetvi-kakkad" target="_blank" rel="noopener">linkedin.com/in/hetvi-kakkad ↗</a></div><div class="card"><h3>GitHub</h3><a href="https://github.com/Hetvikakkad" target="_blank" rel="noopener">github.com/Hetvikakkad ↗</a></div></div><div class="actions"><a class="btn primary" href="resume.pdf" download>↓ Download full resume</a></div></div></section>
+<section id="contact"><div class="wrap reveal"><div class="sectionhead"><div class="eyebrow">Get in touch</div><h2>Let's build something great.</h2><p>Reach out for professional opportunities, collaborations, or a conversation about mobile development.</p></div><div class="contact"><div class="card"><h3>Email</h3><a href="mailto:hetvikakkad11@gmail.com">hetvikakkad11@gmail.com</a></div><div class="card"><h3>Phone</h3><a href="tel:+919913917000">+91 9913917000</a></div><div class="card"><h3>LinkedIn</h3><a href="https://linkedin.com/in/hetvi-kakkad" target="_blank" rel="noopener">View LinkedIn profile ↗</a></div><div class="card"><h3>GitHub</h3><a href="https://github.com/Hetvikakkad" target="_blank" rel="noopener">Explore GitHub ↗</a></div></div><div class="actions"><a class="btn primary" href="resume.pdf" download>↓ Download full resume</a></div></div></section>
 </main>
 <footer><div class="wrap">© <span id="year">2026</span> Hetvi Kakkad · Designed with care and a little motion ✦</div></footer>
 <script>
