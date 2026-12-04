@@ -180,7 +180,20 @@ footer{border-top-color:rgba(148,190,210,.16)}
  line-height:1.3;
  color:var(--text);
 }
-.contact .card a{
+.contact .card a{position:relative;z-index:2;touch-action:manipulation;
+ display:inline-flex;
+ align-items:center;
+ gap:7px;
+ width:fit-content;
+ max-width:100%;
+ color:var(--cyan);
+ font-size:.98rem;
+ line-height:1.55;
+ text-decoration:none;
+ overflow-wrap:anywhere;
+ word-break:normal;
+ transition:color .2s ease,transform .2s ease;
+}
  display:inline-flex;
  align-items:center;
  gap:7px;
@@ -304,106 +317,20 @@ footer{border-top-color:rgba(148,190,210,.16)}
  .contact .card:hover{transform:none}
 }
 
-
-/* Theme 1: Midnight Blue + Electric Purple */
-:root{
- --bg:#0B1020;
- --panel:#172033;
- --panel2:#11182A;
- --text:#F1F5FF;
- --muted:#A7B2CC;
- --cyan:#A78BFA;
- --violet:#C4B5FD;
- --line:rgba(167,139,250,.20);
-}
-body{background:var(--bg);color:var(--text)}
-body:before{
- background:radial-gradient(circle at 16% 16%,rgba(139,92,246,.18),transparent 32%),
- radial-gradient(circle at 82% 30%,rgba(196,181,253,.12),transparent 30%),
- radial-gradient(circle at 50% 85%,rgba(59,130,246,.08),transparent 28%);
-}
-nav{background:rgba(11,16,32,.90);border-bottom-color:rgba(167,139,250,.18)}
-.eyebrow,.meta,.contact a,.projecttop .tag{color:#C4B5FD}
-.hero h1 .gradient{background:linear-gradient(100deg,#A78BFA 5%,#C4B5FD 55%,#93C5FD 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.btn{border-color:rgba(167,139,250,.36);background:linear-gradient(120deg,rgba(139,92,246,.18),rgba(196,181,253,.12));color:#F1F5FF}
-.btn:hover{box-shadow:0 12px 32px rgba(167,139,250,.18)}
-.btn.primary{background:linear-gradient(110deg,#A78BFA,#C4B5FD);color:#0B1020;border:0}
-.hero-card{background:linear-gradient(145deg,rgba(23,32,51,.96),rgba(17,24,42,.90));border-color:rgba(167,139,250,.22)}
-.hero-card:before{background:rgba(139,92,246,.13)}
-.monogram{background:linear-gradient(135deg,#A78BFA,#C4B5FD 65%,#93C5FD);color:#0B1020;box-shadow:0 0 45px rgba(167,139,250,.18)}
-.stat strong{color:#C4B5FD}
-.card{background:linear-gradient(145deg,rgba(23,32,51,.96),rgba(17,24,42,.90));border-color:rgba(167,139,250,.18)}
-.card:hover{border-color:rgba(167,139,250,.48)}
-.chip{background:rgba(139,92,246,.09);border-color:rgba(167,139,250,.24);color:#E5DEFF}
-.chip:hover{background:rgba(139,92,246,.16);border-color:rgba(196,181,253,.52)}
-.timeline{border-left-color:rgba(167,139,250,.42)}
-.timeline .card:before{background:#A78BFA;box-shadow:0 0 0 5px rgba(139,92,246,.16)}
-#scroll-progress{background:linear-gradient(90deg,#8B5CF6,#A78BFA,#C4B5FD,#93C5FD);box-shadow:0 0 12px rgba(167,139,250,.45)}
-.contact .card{background:linear-gradient(145deg,rgba(23,32,51,.96),rgba(17,24,42,.90))}
-.jackpot-preview{background:linear-gradient(135deg,#211B36,#302448 55%,#151B2D)}
-.jackpot-preview:before{background:radial-gradient(circle at 30% 40%,rgba(167,139,250,.25),transparent 34%),radial-gradient(circle at 75% 70%,rgba(196,181,253,.22),transparent 30%)}
-.jalaram-preview{background:linear-gradient(135deg,#17233A,#24264A 55%,#151B2D)}
-.jalaram-preview:before{background:radial-gradient(circle at 25% 45%,rgba(147,197,253,.25),transparent 34%),radial-gradient(circle at 75% 65%,rgba(139,92,246,.22),transparent 30%)}
-.preview-line{background:linear-gradient(90deg,#A78BFA,#C4B5FD)}
-
-
-/* Theme 2: Elegant White + Royal Blue */
-:root{
- --bg:#F8FAFC;
- --panel:#FFFFFF;
- --panel2:#EFF4FB;
- --text:#0F172A;
- --muted:#526174;
- --cyan:#2563EB;
- --violet:#1D4ED8;
- --line:rgba(37,99,235,.18);
-}
-body{background:var(--bg);color:var(--text)}
-body:before{
- background:radial-gradient(circle at 16% 16%,rgba(37,99,235,.08),transparent 32%),
- radial-gradient(circle at 82% 30%,rgba(96,165,250,.09),transparent 30%),
- radial-gradient(circle at 50% 85%,rgba(29,78,216,.04),transparent 28%);
-}
-nav{background:rgba(248,250,252,.92);border-bottom-color:rgba(37,99,235,.15)}
-.eyebrow,.meta,.contact a,.projecttop .tag{color:#2563EB}
-.hero h1 .gradient{background:linear-gradient(100deg,#2563EB 5%,#1D4ED8 55%,#60A5FA 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.btn{border-color:rgba(37,99,235,.28);background:linear-gradient(120deg,rgba(37,99,235,.07),rgba(96,165,250,.10));color:#0F172A}
-.btn:hover{box-shadow:0 12px 32px rgba(37,99,235,.12)}
-.btn.primary{background:linear-gradient(110deg,#2563EB,#1D4ED8);color:#FFFFFF;border:0}
-.hero-card{background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(239,244,251,.95));border-color:rgba(37,99,235,.18);box-shadow:0 18px 55px rgba(15,23,42,.06)}
-.hero-card:before{background:rgba(37,99,235,.07)}
-.monogram{background:linear-gradient(135deg,#2563EB,#1D4ED8 65%,#60A5FA);color:#FFFFFF;box-shadow:0 0 35px rgba(37,99,235,.14)}
-.stat strong{color:#2563EB}
-.card{background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(239,244,251,.94));border-color:rgba(37,99,235,.15);box-shadow:0 10px 30px rgba(15,23,42,.035)}
-.card:hover{border-color:rgba(37,99,235,.40);box-shadow:0 16px 40px rgba(37,99,235,.08)}
-.chip{background:rgba(37,99,235,.055);border-color:rgba(37,99,235,.19);color:#1E3A8A}
-.chip:hover{background:rgba(37,99,235,.10);border-color:rgba(37,99,235,.42)}
-.timeline{border-left-color:rgba(37,99,235,.30)}
-.timeline .card:before{background:#2563EB;box-shadow:0 0 0 5px rgba(37,99,235,.10)}
-#scroll-progress{background:linear-gradient(90deg,#1D4ED8,#2563EB,#60A5FA);box-shadow:0 0 12px rgba(37,99,235,.28)}
-.contact .card{background:linear-gradient(145deg,#FFFFFF,#EFF4FB)}
-.jackpot-preview{background:linear-gradient(135deg,#DBEAFE,#EFF6FF 55%,#E0E7FF)}
-.jackpot-preview:before{background:radial-gradient(circle at 30% 40%,rgba(37,99,235,.13),transparent 34%),radial-gradient(circle at 75% 70%,rgba(96,165,250,.16),transparent 30%)}
-.jalaram-preview{background:linear-gradient(135deg,#E0F2FE,#EFF6FF 55%,#DBEAFE)}
-.jalaram-preview:before{background:radial-gradient(circle at 25% 45%,rgba(29,78,216,.12),transparent 34%),radial-gradient(circle at 75% 65%,rgba(37,99,235,.13),transparent 30%)}
-.preview-line{background:linear-gradient(90deg,#2563EB,#60A5FA)}
-footer{color:#526174}
-
 </style>
 </head>
 <body>
 <div id="scroll-progress"></div>
-<nav><div class="wrap navinner"><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a></div><a class="btn" href="#contact">Let's connect ↗</a></div></nav>
+<nav><div class="wrap navinner"><a class="brand" href="#home">HETVI<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a></div><a class="btn" href="#contact">Let's connect ↗</a></div></nav>
 <main>
 <div class="wrap hero" id="home">
-<div class="reveal"><div class="eyebrow">Flutter Mobile Developer · Ahmedabad, Gujarat</div><h1>Hi, I'm Hetvi<br><span class="gradient">Kakkad.</span></h1><p>Building thoughtful cross-platform mobile experiences for iOS and Android. Experienced in Flutter, Dart, backend integrations, real-time communication, and delivering apps across multiple business domains.</p><div class="actions"><a class="btn primary" href="resume.pdf" download="hetvikakkad_cv.pdf">↓ Download Resume</a><a class="btn" href="#projects">Explore my work ↘</a></div></div>
-<div class="hero-card reveal"><div class="monogram">HK</div><h3>Hetvi Kakkad</h3><div class="role">Flutter Mobile Developer</div><div class="statgrid"><div class="stat"><strong>3+ yrs</strong><small>Experience</small></div><div class="stat"><strong>10+</strong><small>Projects delivered<br>Apps &amp; websites</small></div><div class="stat"><strong>iOS + Android</strong><small>Cross-platform</small></div></div></div>
+<div class="reveal"><div class="eyebrow">Flutter Mobile Developer · Ahmedabad, Gujarat</div><h1>Hi, I'm Hetvi<br><span class="gradient">Kakkad.</span></h1><p>Building thoughtful cross-platform mobile experiences for iOS and Android. Experienced in Flutter, Dart, backend integrations, real-time communication, and delivering apps across multiple business domains.</p><div class="actions"><a class="btn primary" href="resume.pdf" download>↓ Download Resume</a><a class="btn" href="#projects">Explore my work ↘</a></div></div>
+<div class="hero-card reveal"><div class="monogram">HK</div><h3>Hetvi Kakkad</h3><div class="role">Flutter Mobile Developer</div><div class="statgrid"><div class="stat"><strong>3+ yrs</strong><small>Experience</small></div><div class="stat"><strong>6+</strong><small>Apps delivered</small></div><div class="stat"><strong>500+</strong><small>Saathi4U users</small></div><div class="stat"><strong>iOS + Android</strong><small>Cross-platform</small></div></div></div>
 </div>
 <section id="about"><div class="wrap reveal"><div class="sectionhead"><div class="eyebrow">A little about me</div><h2>Turning ideas into mobile experiences.</h2></div><div class="card"><p>Flutter Mobile Developer with 3+ years of experience developing and delivering cross-platform iOS and Android applications using Flutter and Dart. Experienced in REST API integration, GraphQL, Firebase, state management, real-time communication, authentication, and responsive UI development. Hands-on across CRM, e-commerce, insurance, ERP, and real estate applications. Skilled in designing scalable mobile solutions, integrating backend services, debugging production issues, and collaborating throughout the software development lifecycle.</p></div></div></section>
 <section id="skills"><div class="wrap reveal"><div class="sectionhead"><div class="eyebrow">Technical toolkit</div><h2>Skills & capabilities</h2></div><div class="grid2"><div class="card"><h3>Mobile Development</h3><div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">iOS (Swift)</span><span class="chip">Android</span></div></div><div class="card"><h3>Backend & Database</h3><div class="chips"><span class="chip">Firebase Auth</span><span class="chip">Firestore</span><span class="chip">Firebase Storage</span><span class="chip">MySQL</span><span class="chip">Python</span><span class="chip">Django</span></div></div><div class="card"><h3>APIs & Tools</h3><div class="chips"><span class="chip">GraphQL</span><span class="chip">REST APIs</span><span class="chip">Git</span><span class="chip">GitHub</span></div></div><div class="card"><h3>AI-powered development</h3><p>Using ChatGPT, Claude, Cursor, and Gemini to assist code generation and review, troubleshooting, documentation, and development workflows.</p></div></div></div></section>
 <section id="experience"><div class="wrap reveal"><div class="sectionhead"><div class="eyebrow">Career journey</div><h2>Professional experience</h2></div><div class="timeline">
-<div class="card"><div class="meta">May 2026 – Present · Ahmedabad / Remote</div><h3>Freelance Flutter &amp; Web Developer</h3><p>Developing mobile and web solutions for clients, including the Saathi4U matrimony application and business websites for Jackpot Garments and Jalaram Group. Building responsive interfaces, integrating app features and APIs, and presenting client brands through polished digital experiences.</p><div class="chips"><span class="chip">Saathi4U · Flutter App</span><span class="chip">Jackpot Garments · Website</span><span class="chip">Jalaram Group · Website</span><span class="chip">Flutter</span><span class="chip">HTML · CSS · JavaScript</span></div></div>
-<div class="card"><div class="meta">September 2023 – May 2026 · Ahmedabad</div><h3>Senior Flutter Developer — Salt Pixels Pvt. Ltd.</h3><p>Engineered and maintained 6+ cross-platform Flutter applications across real estate, steel manufacturing, insurance, and digital accessories, serving 200+ end users.</p><div class="chips"><span class="chip">MIT Steel ERP · 40% less manual entry</span><span class="chip">Mount CRM</span><span class="chip">Fingers E-commerce</span><span class="chip">PBB Connect Chat</span><span class="chip">Arron Insurance</span></div></div>
+<div class="card"><div class="meta">September 2023 – May 2026 · Ahmedabad</div><h3>Junior Flutter Developer — Salt Pixels Pvt. Ltd.</h3><p>Engineered and maintained 6+ cross-platform Flutter applications across real estate, steel manufacturing, insurance, and digital accessories, serving 200+ end users.</p><div class="chips"><span class="chip">MIT Steel ERP · 40% less manual entry</span><span class="chip">Mount CRM</span><span class="chip">Fingers E-commerce</span><span class="chip">PBB Connect Chat</span><span class="chip">Arron Insurance</span></div></div>
 <div class="card"><div class="meta">January 2023 – May 2023 · Ahmedabad</div><h3>iOS Developer Intern — IConflux Technologies Pvt. Ltd.</h3><p>Gained hands-on experience in iOS application development using Swift, contributing to mobile feature development and UI implementation.</p></div>
 <div class="card"><div class="meta">Ahmedabad</div><h3>Python Django Developer Intern — BrainyBeam Technologies</h3><p>Engineered backend web features using Python and Django; worked on database models, views, and REST endpoints.</p></div>
 </div></div></section>
@@ -412,7 +339,7 @@ footer{color:#526174}
 <div class="grid2 freelance-grid">
 <div class="card freelance-card"><div class="web-preview jackpot-preview"><span class="preview-pill">FREELANCE WEBSITE</span><div class="preview-brand">JACKPOT<br><span>GARMENTS</span></div><div class="preview-line"></div><div class="preview-sub">Men’s & Women’s Readymade Garments</div></div><div class="projecttop"><h3>Jackpot Garments</h3><span class="tag">Website</span></div><p>Readymade garments website showcasing men’s and women’s collections, including kurta sets, western, casual, formal, and nightwear styles.</p><div class="chips"><span class="chip">Static Website</span><span class="chip">Responsive UI</span></div><a class="btn project-link" href="https://jackpotgarments.in/" target="_blank" rel="noopener">Visit website ↗</a></div>
 <div class="card freelance-card"><div class="web-preview jalaram-preview"><span class="preview-pill">FREELANCE WEBSITE</span><div class="preview-brand">JALARAM<br><span>GROUP</span></div><div class="preview-line"></div><div class="preview-sub">Insurance Consultancy · Logistics</div></div><div class="projecttop"><h3>Jalaram Group</h3><span class="tag">Website</span></div><p>Group website presenting Jalaram Consultancy’s insurance services and Jalaram Logistics’ goods transportation solutions using 20FT and 40FT trucks and trailers.</p><div class="chips"><span class="chip">Static Website</span><span class="chip">Responsive UI</span></div><a class="btn project-link" href="https://jalaramgrp.in/" target="_blank" rel="noopener">Visit website ↗</a></div>
-<div class="card freelance-card"><div class="projecttop"><h3>Saathi4U — Matrimony App</h3><span class="tag">Freelance App</span></div><p>Matrimony app for partner discovery with smart matching, real-time one-to-one chat, connection requests, likes, and profile filters for age, location, religion, and preferences.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">Socket.IO</span><span class="chip">GraphQL</span></div></div></div>
+<div class="card freelance-card"><div class="projecttop"><h3>Saathi4U — Matrimony App</h3><span class="tag">Freelance App</span></div><p>Matrimony app for partner discovery with smart matching, real-time one-to-one chat, connection requests, likes, and profile filters for age, location, religion, and preferences. Active user base of 500+.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">Socket.IO</span><span class="chip">GraphQL</span></div></div></div>
 <div class="sectionhead" style="margin-top:36px;margin-bottom:18px"><div class="eyebrow">Company projects</div><h2 style="font-size:clamp(1.45rem,3vw,2rem)">Professional applications</h2><p>Mobile solutions delivered as part of my professional experience.</p></div>
 <div class="grid2">
 
@@ -425,7 +352,7 @@ footer{color:#526174}
 <div class="card"><div class="projecttop"><h3>Fashion Revolution — Website</h3><span class="tag">Academic</span></div><p>Online clothing store built as BCA final-year project, including backend logic, database schema, and frontend templates using Django.</p><div class="chips"><span class="chip">Python</span><span class="chip">Django</span></div></div>
 </div></div></section>
 <section id="education"><div class="wrap reveal"><div class="sectionhead"><div class="eyebrow">Academic background</div><h2>Education & languages</h2></div><div class="grid2"><div class="card"><div class="meta">2021 – 2023</div><h3>Master of Computer Application (MCA)</h3><p>GLS University · Ahmedabad</p></div><div class="card"><div class="meta">2018 – 2021</div><h3>Bachelor of Computer Application (BCA)</h3><p>Shri Umiya BCA College · Gujarat University · Ahmedabad</p></div><div class="card"><h3>Languages</h3><div class="chips"><span class="chip">English</span><span class="chip">Hindi</span><span class="chip">Gujarati</span></div></div><div class="card"><h3>Domains</h3><div class="chips"><span class="chip">CRM</span><span class="chip">E-commerce</span><span class="chip">ERP</span><span class="chip">Insurance</span><span class="chip">Real Estate</span><span class="chip">Steel Industry</span></div></div></div></div></section>
-<section id="contact"><div class="wrap reveal"><div class="sectionhead"><div class="eyebrow">Get in touch</div><h2>Let's build something great.</h2><p>Reach out for professional opportunities, collaborations, or a conversation about mobile development.</p></div><div class="contact"><div class="card"><h3>Email</h3><a href="mailto:hetvikakkad11@gmail.com">hetvikakkad11@gmail.com</a></div><div class="card"><h3>Phone</h3><a href="tel:+919913917000">+91 9913917000</a></div><div class="card"><h3>LinkedIn</h3><a href="https://linkedin.com/in/hetvi-kakkad" target="_blank" rel="noopener">View LinkedIn profile ↗</a></div><div class="card"><h3>GitHub</h3><a href="https://github.com/Hetvikakkad" target="_blank" rel="noopener">Explore GitHub ↗</a></div></div><div class="actions"><a class="btn primary" href="resume.pdf" download="hetvikakkad_cv.pdf">↓ Download full resume</a></div></div></section>
+<section id="contact"><div class="wrap reveal"><div class="sectionhead"><div class="eyebrow">Get in touch</div><h2>Let's build something great.</h2><p>Reach out for professional opportunities, collaborations, or a conversation about mobile development.</p></div><div class="contact"><div class="card"><h3>Email</h3><a href="mailto:hetvikakkad11@gmail.com">hetvikakkad11@gmail.com</a></div><div class="card"><h3>Phone</h3><a href="tel:+919913917000">+91 9913917000</a></div><div class="card"><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/hetvi-kakkad-74447818a/" target="_blank" rel="noopener noreferrer" aria-label="Open Hetvi Kakkad LinkedIn profile">View LinkedIn profile ↗</a></div><div class="card"><h3>GitHub</h3><a href="https://github.com/Hetvikakkad" target="_blank" rel="noopener">Explore GitHub ↗</a></div></div><div class="actions"><a class="btn primary" href="resume.pdf" download>↓ Download full resume</a></div></div></section>
 </main>
 <footer><div class="wrap">© <span id="year">2026</span> Hetvi Kakkad · Designed with care and a little motion ✦</div></footer>
 <script>
